@@ -155,7 +155,7 @@ def eliminar_consola(consolas,ventas):
         print("Eliminación cancelada!")
 
 #ppal
-while True:
+while True: 
     menu()
     op = leer_opcion()
     if op == 1 :
